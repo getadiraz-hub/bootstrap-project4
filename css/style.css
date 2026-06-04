@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+ul {
+    list-style: none;
+}
+
+a {
+    text-decoration: none;
+    display: inline-block;
+}
+
+img {
+    max-width: 100%;
+    width: 100%;
+}
+
+
+
+
+
+
+.navbar ul li a {
+    color: white !important;
+}
+
+.navbar-nav li a{
+    line-height: 1.2em;
+    color: #0000;
+    text-shadow:
+        0 0 white,
+        0 -1.2em white;
+    overflow: hidden;
+    transition: .3s;
+}
+
+.navbar-nav li a:hover{
+    text-shadow: 
+    0 1.2em white, 
+    0 0 white;
+}
+
+.create_account a:hover{
+    background-color: black;
+    border-radius: 24px;
+    color:white;
+}
+
+
+
+
+
+.banner {
+    min-height: calc(100vh-10px);
+    height: calc(100vh-10px);
+    background-image: url('../images/banner.png');
+    height: 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.banner_text2 ul {
+    backdrop-filter: blur(20px);
+    justify-content: space-evenly;
+}
+
+.banner_text2 li {
+    padding-right: 60px;
+    margin:0 auto;
+    border-right: 1px solid white;
+}
+
+.banner_text2 li:last-child {
+    border: none;
+}
+
+.icon{
+    max-width: 40px;
+    width: 100%;
+}
+
+.vehicles_content li {
+    margin-right: 20px;
+}
+
+
+
+
+
+.cardText {
+    background: rgba(255, 255, 255, 0.2);
+    /* Increase this pixel value to make the background blurrier */
+    backdrop-filter: blur(2px);
+    -webkit-backdrop-filter: blur(2px);
+}
+
+.card_icon {
+    max-width: 25px;
+    width: 100%;
+}
+
